@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { CtaBand, NextSteps, PageHero, ReferenceCards } from "@/components/blocks";
 import { FeatureGrid, QuoteBanner, SplitBlock } from "@/components/page-blocks";
-import { Container, Placeholder, Section, SectionHeader } from "@/components/ui";
-import { Reveal, Stagger, StaggerItem } from "@/components/motion-primitives";
+import { TrekProject } from "@/components/trek";
+import { Container, Section, SectionHeader } from "@/components/ui";
+import { Reveal } from "@/components/motion-primitives";
 import { SPORT_CONSTRAINTS, SPORT_PROJECTS } from "@/content/creations";
 
 export const metadata: Metadata = {
   title: "Nutrition sportive et produits lyophilisés",
   description:
-    "Plats lyophilisés, barres énergétiques et repas d'effort conçus par un chef qui court. Une seconde spécialité, sans huiles essentielles : rendre gourmand un produit déshydraté.",
+    "TREK'ADVENTUR, trente recettes lyophilisées créées avec Marie de Livinhac par un chef qui court. Sans huiles essentielles : rendre gourmand un plat d'effort.",
   alternates: { canonical: "/nutrition-sportive/" },
 };
 
@@ -22,6 +23,9 @@ export default function Page() {
         image="/images/endurance.webp"
         imageAlt="Repas d'effort et nutrition sportive"
       />
+
+      {/* Le projet phare, demande d'Aymeric du 16 décembre 2026 */}
+      <TrekProject />
 
       {/* Pourquoi lui */}
       <Section tone="deep">
@@ -48,39 +52,29 @@ export default function Page() {
         </Container>
       </Section>
 
-      {/* Les deux projets */}
+      {/* Le second projet. Marie de Livinhac a son bloc en tête de page. */}
       <Section>
         <Container>
           <SectionHeader
-            kicker="Les projets en cours"
-            title="Deux gammes, deux contraintes opposées"
+            kicker="L'autre projet en cours"
+            title="Une contrainte opposée, la même méthode"
           />
-          <Stagger className="mt-12 grid gap-4 lg:grid-cols-2">
-            {SPORT_PROJECTS.map((p) => (
-              <StaggerItem key={p.slug} className="h-full">
-                <div className="card flex h-full flex-col rounded-3xl p-8 lg:p-10">
-                  <h3 className="font-display text-2xl lg:text-3xl">
+          {SPORT_PROJECTS.filter((p) => p.slug === "randofruits").map((p) => (
+            <Reveal key={p.slug} delay={0.1}>
+              <div className="card mt-12 grid gap-8 rounded-3xl p-8 lg:grid-cols-12 lg:gap-14 lg:p-12">
+                <div className="lg:col-span-5">
+                  <h3 className="font-display text-2xl lg:text-4xl">
                     {p.partner}
                   </h3>
-                  <p className="mt-2 text-sm text-vert">{p.brands}</p>
-                  <p className="mt-6 text-encre-soft">{p.text}</p>
-                  <p className="mt-5 flex-1 text-encre-soft">{p.result}</p>
-                  <p className="font-display mt-8 border-t border-line pt-6 text-xl leading-snug">
-                    « {p.quote} »
-                  </p>
+                  <p className="mt-3 text-sm text-vert">{p.brands}</p>
                 </div>
-              </StaggerItem>
-            ))}
-          </Stagger>
-
-          <Reveal delay={0.15}>
-            <Placeholder title="Visuels Trek & Adventure" className="mt-8">
-              Photos de packaging des trente plats lyophilisés et date exacte du
-              lancement. Le nom et le visage d&apos;Aymeric seront associés à la
-              marque : cette page devra le dire explicitement une fois le
-              lancement confirmé. Demandés le 17 août 2026.
-            </Placeholder>
-          </Reveal>
+                <div className="space-y-5 text-encre-soft lg:col-span-7">
+                  <p>{p.text}</p>
+                  <p>{p.result}</p>
+                </div>
+              </div>
+            </Reveal>
+          ))}
         </Container>
       </Section>
 

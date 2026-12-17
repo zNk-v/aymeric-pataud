@@ -194,7 +194,7 @@ export const REFERENCES: Reference[] = [
   {
     slug: "marie-de-livinhac",
     name: "Marie de Livinhac",
-    sector: "Plats lyophilisés premium, marques Trek & Adventure et Croq et Craq",
+    sector: "Plats lyophilisés premium, marques TREK'ADVENTUR et Croq et Craq",
     audience: ["industriel"],
     logo: "/images/logos/marie-de-livinhac.webp",
     website: "https://mariedelivinhac.com/",
@@ -203,7 +203,7 @@ export const REFERENCES: Reference[] = [
     work:
       "Conception et optimisation d'une gamme premium, sur des profils aromatiques capables de résister à la lyophilisation, de conserver leur complexité après réhydratation et de recréer la sensation d'un plat cuisiné.",
     result:
-      "Une gamme qui prouve qu'on peut allier praticité extrême et plaisir gustatif.",
+      "Trente recettes pour la gamme TREK'ADVENTUR, avec ma photo sur chaque emballage et sans une goutte d'huile essentielle. Les plats sont en vente, les entrées et les desserts arrivent début 2027.",
     pullQuote: "L'un des plus grands défis de ma vie. Et clairement le plus excitant.",
   },
   {

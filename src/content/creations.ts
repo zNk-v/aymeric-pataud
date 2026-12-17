@@ -148,8 +148,8 @@ export const DAIRY_LOCK = {
 export const SPORT_PROJECTS = [
   {
     partner: "Marie de Livinhac",
-    brands: "Trek & Adventure et Croq et Craq",
-    text: "Trente plats lyophilisés lancés à la rentrée, pour ceux qui voyagent léger et refusent de manger sans plaisir. Entrées, plats, desserts, boissons. Un seul geste : ajouter de l'eau chaude.",
+    brands: "TREK'ADVENTUR et Croq et Craq",
+    text: "Trente recettes lyophilisées, pour ceux qui voyagent léger et refusent de manger sans plaisir. Entrées, plats, desserts. Un seul geste : ajouter de l'eau chaude.",
     result:
       "Des profils aromatiques capables de résister à la lyophilisation, de conserver leur complexité après réhydratation, et de recréer la sensation d'un plat cuisiné plutôt que d'une ration technique.",
     quote: "L'un des plus grands défis de ma vie. Et clairement le plus excitant.",

@@ -10,6 +10,7 @@ import {
   Workshops,
 } from "@/components/home";
 import { CtaBand, TedxBlock } from "@/components/blocks";
+import { TrekFeature } from "@/components/trek";
 
 export const metadata: Metadata = {
   title: "Aymeric Pataud — Expert du goût",
@@ -29,6 +30,8 @@ export const metadata: Metadata = {
  *  - les témoignages  -> /references/ et les pages profil
  * Les deux ateliers remontent sous la bande preuve depuis le 7 octobre 2026 :
  * le visiteur réunionnais comme le client d'Amiens doit se reconnaître vite.
+ * La réalisation TREK'ADVENTUR s'intercale juste après depuis le
+ * 17 décembre 2026 : une preuve de R&D, avant le choix du parcours.
  */
 export default function Home() {
   return (
@@ -36,6 +39,7 @@ export default function Home() {
       <Hero />
       <ProofBar />
       <Workshops />
+      <TrekFeature />
       <ProfileFork />
       <LabelArgument />
       <Hydrosolubles />

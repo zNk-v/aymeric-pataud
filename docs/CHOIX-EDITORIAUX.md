@@ -236,8 +236,8 @@ compte exact, on n'en invente pas un.
 
 ### La nutrition sportive, une seconde spécialité
 
-Trente plats lyophilisés avec Marie de Livinhac, son visage associé à la
-marque Trek & Adventure, des barres 100 % réunionnaises avec Randofruits. Et
+Trente recettes lyophilisées avec Marie de Livinhac, son visage associé à la
+marque TREK'ADVENTUR, des barres 100 % réunionnaises avec Randofruits. Et
 surtout : **sans aucune huile essentielle**. C'est ce qui rend cette page
 utile au-delà d'elle-même, puisqu'elle prouve que sa méthode ne dépend pas de
 son outil. L'ultra-trail n'est pas une anecdote non plus : il mange ce
