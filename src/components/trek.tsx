@@ -6,8 +6,11 @@ import { Arrow, Button, Container, Kicker, Section, SectionHeader } from "./ui";
 import { asset } from "@/lib/asset";
 import { TREK, TREK_LABELS } from "@/content/trek";
 
-/** Format des étiquettes fournies : 368,25 x 283,5 points. */
-const LABEL_RATIO = "aspect-[1473/1134]";
+/**
+ * Format des étiquettes de plats : 453,75 x 297,75 points, exportées en
+ * 960 x 626 pixels (bande vide du haut du PDF retirée).
+ */
+const LABEL_RATIO = "aspect-[480/313]";
 
 /* ============================================= Accueil : bloc réalisation */
 /**
@@ -60,8 +63,8 @@ export function TrekFeature() {
                   />
                 </div>
                 <figcaption className="mt-4 text-sm text-encre-soft">
-                  {label.name}, {label.kind.toLowerCase()} de la gamme.
-                  Disponible {label.status.toLowerCase()}.
+                  {label.name}, l&apos;un des seize plats de la
+                  gamme, en vente.
                 </figcaption>
               </figure>
             </Reveal>
@@ -109,7 +112,12 @@ export function TrekProject() {
           ))}
         </Stagger>
 
-        <Stagger className="mt-14 grid gap-x-5 gap-y-8 sm:grid-cols-2">
+        <Reveal>
+          <h3 className="font-display mt-16 text-2xl lg:text-3xl">
+            Les seize plats, en vente
+          </h3>
+        </Reveal>
+        <Stagger className="mt-8 grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
           {TREK_LABELS.map((l) => (
             <StaggerItem key={l.name}>
               <figure>
@@ -120,15 +128,12 @@ export function TrekProject() {
                     src={asset(l.image)}
                     alt={`Étiquette ${TREK.name} « ${l.name} », avec le portrait et la signature d'Aymeric Pataud`}
                     fill
-                    sizes="(max-width: 640px) 100vw, 50vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     className="object-cover"
                   />
                 </div>
-                <figcaption className="mt-3 flex items-baseline justify-between gap-4 text-sm">
-                  <span className="font-medium">{l.name}</span>
-                  <span className="shrink-0 text-encre-soft">
-                    {l.kind}, {l.status.toLowerCase()}
-                  </span>
+                <figcaption className="mt-3 text-sm font-medium">
+                  {l.name}
                 </figcaption>
               </figure>
             </StaggerItem>
